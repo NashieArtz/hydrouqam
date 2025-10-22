@@ -1,7 +1,3 @@
-# TP1 - Contrôleur du barrage HydroUQAM
-# Nadia Belblidia-Guerroumi (groupe 011)
-# Ange WU WUXA90340201
-#
 # Ce programme permet de contrôler le degré
 # d'ouverture de 8 portes d'un barrage
 # avec avertissement d'un débit trop bas
